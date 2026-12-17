@@ -6,5 +6,5 @@ I enjoy making tools that make my working life easier — Swift on the desktop, 
 Oracle Cloud and Claude Code tooling/plugins. The pinned repos below are all exactly that.
 
 <!-- TRAFFIC:START -->
-Across these tools: 4,378 clones, 2,773 views, 622 release downloads since March 2026.
+Across these tools: 4,442 clones, 2,797 views, 624 release downloads since March 2026.
 <!-- TRAFFIC:END -->
